@@ -1,0 +1,152 @@
+<html>
+
+<head>
+    <title>Student Registration Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Online Registration Portal</h1>
+        <h2>Chitkara University, Rajpura</h2>
+        <p>Fill in the form below to register yourself.</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#registration">Registration Form</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to Student Registration</h2>
+
+            <p>
+                This portal is designed to collect student information for college admission and registration. Please
+                enter your correct details.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required minlength="3"
+                    maxlength="30" pattern="[A-Za-z ]+">
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label for="phone">Mobile Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your mobile number" required
+                    pattern="[0-9]{10}" maxlength="10">
+
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" required minlength="8"
+                    maxlength="16" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,16}">
+
+                <br><br>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="16" max="35" required>
+
+                <br><br>
+
+                <label>Gender:</label>
+
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+
+                <br><br>
+
+                <label>Hobbies:</label>
+
+                <input type="checkbox" id="coding" name="hobbies" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="gaming" name="hobbies" value="Gaming">
+                <label for="gaming">Gaming</label>
+
+                <input type="checkbox" id="music" name="hobbies" value="Music">
+                <label for="music">Music</label>
+
+                <br><br>
+
+                <label for="course">Select Course:</label>
+
+                <select id="course" name="course" required>
+
+                    <option value="">Select your course</option>
+                    <option value="BTech CSE">B.Tech CSE</option>
+                    <option value="BTech AI">B.Tech AI</option>
+                    <option value="BTech Data Science">B.Tech Data Science</option>
+                    <option value="BCA">BCA</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="address">Address:</label>
+
+                <br>
+
+                <textarea id="address" name="address" rows="5" cols="40" placeholder="Enter your address" required
+                    minlength="10" maxlength="200"></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit Registration</button>
+
+                <button type="reset">Reset Form</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer id="contact">
+        <h2>Contact Information</h2>
+
+        <p>University: Chitkara University</p>
+
+        <p>Location: Rajpura, Punjab</p>
+
+        <p>
+            Email:
+            <a href="mailto:divyansh@gmail.com">
+                divyansh@gmail.com
+            </a>
+        </p>
+
+        <p>Created by: Divyansh Garg</p>
+
+        <p>&copy; 2026 Student Registration Portal</p>
+    </footer>
+
+</body>
+
+</html>
