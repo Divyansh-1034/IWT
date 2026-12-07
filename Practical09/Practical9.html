@@ -1,0 +1,262 @@
+<html>
+
+<head>
+    <title>Student Portal - Chitkara University</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <h2>Chitkara University, Rajpura</h2>
+
+        <p>
+            Welcome to the Student Portal. Manage your registration and explore student information.
+        </p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <h2>Navigation Menu</h2>
+
+        <a href="#home">Home</a> |
+        <a href="#about">About Us</a> |
+        <a href="#services">Student Services</a> |
+        <a href="#registration">Registration</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="home">
+
+            <h2>Welcome to Student Portal</h2>
+
+            <p>
+                This portal provides students with a simple platform to access college information and complete their registration process.
+            </p>
+
+            <p>
+                Students can explore available courses, register their details and access useful educational resources.
+            </p>
+
+            <a href="#registration">
+                <button type="button">Register Now</button>
+            </a>
+
+        </section>
+
+        <hr>
+
+        <section id="about">
+
+            <h2>About Our University</h2>
+
+            <p>
+                Chitkara University is located in Rajpura, Punjab. It provides various academic programs and learning opportunities for students.
+            </p>
+
+            <p>
+                This student portal is designed to make student information and registration easily accessible.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <section id="services">
+
+            <h2>Student Services</h2>
+
+            <ul>
+                <li>Online Student Registration</li>
+                <li>Course Information</li>
+                <li>Academic Information</li>
+                <li>Student Support</li>
+                <li>Educational Resources</li>
+            </ul>
+
+            <h3>Useful Links</h3>
+
+            <ul>
+                <li>
+                    <a href="https://www.chitkara.edu.in/" target="_blank">University Website</a>
+                </li>
+
+                <li>
+                    <a href="https://www.w3schools.com/" target="_blank">Learning Resources</a>
+                </li>
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <section id="registration">
+
+            <h2>Student Registration Form</h2>
+
+            <p>
+                Please fill in all the required information to complete your registration.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required minlength="3" maxlength="30" pattern="[A-Za-z ]+">
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label for="phone">Mobile Number:</label>
+
+                <input type="tel" id="phone" name="phone" placeholder="Enter your mobile number" required pattern="[0-9]{10}" maxlength="10">
+
+                <br><br>
+
+                <label for="password">Password:</label>
+
+                <input type="password" id="password" name="password" placeholder="Enter password" required minlength="8" maxlength="16" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,16}">
+
+                <br><br>
+
+                <label for="age">Age:</label>
+
+                <input type="number" id="age" name="age" min="16" max="35" required>
+
+                <br><br>
+
+                <label>Gender:</label>
+
+                <input type="radio" id="male" name="gender" value="Male" required>
+
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+
+                <label for="other">Other</label>
+
+                <br><br>
+
+                <label>Hobbies:</label>
+
+                <input type="checkbox" id="coding" name="hobbies" value="Coding">
+
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="gaming" name="hobbies" value="Gaming">
+
+                <label for="gaming">Gaming</label>
+
+                <input type="checkbox" id="music" name="hobbies" value="Music">
+
+                <label for="music">Music</label>
+
+                <br><br>
+
+                <label for="course">Select Course:</label>
+
+                <select id="course" name="course" required>
+
+                    <option value="">Select your course</option>
+
+                    <option value="BTech CSE">B.Tech CSE</option>
+
+                    <option value="BTech AI">B.Tech AI</option>
+
+                    <option value="BTech Data Science">
+                        B.Tech Data Science
+                    </option>
+
+                    <option value="BCA">BCA</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="address">Address:</label>
+
+                <br>
+
+                <textarea id="address" name="address" rows="5" cols="40" placeholder="Enter your address" required minlength="10" maxlength="200"></textarea>
+
+                <br><br>
+
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+                <button type="reset">
+                    Reset Form
+                </button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+
+            <h2>Feedback Messages</h2>
+
+            <p>
+                <strong>Important:</strong>
+                Please check your details before submitting the registration form.
+            </p>
+
+            <p>
+                <strong>Reminder:</strong>
+                 All required fields must be completed.
+            </p>
+
+            <p>
+                <strong>Help:</strong>
+                For any registration-related queries, contact the university.
+            </p>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer id="contact">
+
+        <h2>Contact Information</h2>
+
+        <p>University: Chitkara University</p>
+
+        <p>Location: Rajpura, Punjab</p>
+
+        <p>
+            Email:
+            <a href="mailto:divyansh@gmail.com">
+                divyansh@gmail.com
+            </a>
+        </p>
+
+        <p>Created by: Divyansh Garg</p>
+
+        <p>
+            &copy; 2026 College Student Portal.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
