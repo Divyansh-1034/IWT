@@ -1,0 +1,21 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    margin: 20px;
+}
+
+h2 {
+    color: purple;
+    font-size: 24px;
+    text-align: center;
+}
+
+div {
+    border: 2px solid black;
+    padding: 15px;
+}
+
+p {
+    line-height: 1.5;
+}

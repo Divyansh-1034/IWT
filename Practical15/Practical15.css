@@ -1,0 +1,38 @@
+body {
+    background-color: #f2f2f2;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.news {
+    border: 2px solid darkblue;
+    border-radius: 8px;
+}
+
+.news h2 {
+    color: darkred;
+}
+
+.news p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+@media screen and (min-width: 769px) {
+    .news {
+        width: 45%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    .news {
+        width: 100%;
+    }
+}

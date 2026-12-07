@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    color: black;
+}
+
+.profile {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+#student {
+    border: 3px solid darkblue;
+}
+
+.profile h2 {
+    color: purple;
+}
+
+input[placeholder] {
+    background-color: lightyellow;
+}
+
+.info {
+    padding: 5px;
+}

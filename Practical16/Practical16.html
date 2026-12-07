@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 16</title>
+    <link rel="stylesheet" href="Practical16.css">
+
+    <style>
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        button:active {
+            background-color: green;
+        }
+
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        label::after {
+            content: " *";
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Course</label>
+            <input type="text" placeholder="Enter your course">
+
+            <button type="submit">Register</button>
+        </form>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 17</title>
+    <link rel="stylesheet" href="Practical17.css">
+
+    <style>
+        h1 {
+            text-align: center;
+            color: darkblue;
+            animation: heading 2s infinite alternate;
+        }
+
+        .card {
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        .card img {
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: scale(1.15);
+        }
+
+        button {
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        @keyframes heading {
+            from {
+                transform: translateX(-20px);
+            }
+
+            to {
+                transform: translateX(20px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Product Showcase</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Price: Rs. 1499</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="Smart Watch">
+            <h2>Smart Watch</h2>
+            <p>Price: Rs. 1999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="Speaker">
+            <h2>Bluetooth Speaker</h2>
+            <p>Price: Rs. 999</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

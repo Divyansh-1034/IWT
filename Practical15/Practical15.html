@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 15</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Practical15.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+            font-size: 4vw;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2%;
+            padding: 2%;
+        }
+
+        .news {
+            width: 45%;
+            padding: 2%;
+            background-color: lightblue;
+            margin-bottom: 2%;
+        }
+
+        @media screen and (max-width: 768px) {
+            .news {
+                width: 100%;
+            }
+
+            h1 {
+                font-size: 6vw;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            h1 {
+                font-size: 8vw;
+            }
+
+            .news {
+                padding: 4%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Daily News Portal</h1>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>Latest developments in technology and artificial intelligence.</p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>Get the latest updates about cricket and other sports.</p>
+        </div>
+
+        <div class="news">
+            <h2>Education News</h2>
+            <p>Latest updates about education and examinations.</p>
+        </div>
+
+        <div class="news">
+            <h2>Business News</h2>
+            <p>Updates about business, markets and the economy.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
