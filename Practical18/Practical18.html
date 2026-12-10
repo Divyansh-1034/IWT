@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Grid Layout</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Practical18.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .main-heading {
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .content-box {
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-dark bg-dark p-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">My Website</a>
+
+            <div>
+                <a href="#" class="text-white text-decoration-none me-3">Home</a>
+                <a href="#" class="text-white text-decoration-none me-3">About</a>
+                <a href="#" class="text-white text-decoration-none">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="bg-primary text-white text-center p-5">
+        <h1 class="main-heading">Welcome to My Website</h1>
+        <p class="lead">Learning Bootstrap Grid System</p>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container my-5">
+
+        <h2 class="text-center mb-4">Our Services</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="content-box bg-light text-center p-4 shadow">
+                    <h3>Web Design</h3>
+                    <p>We create attractive and responsive web page designs.</p>
+                    <button class="btn btn-primary">Read More</button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="content-box bg-light text-center p-4 shadow">
+                    <h3>Development</h3>
+                    <p>We develop modern websites using HTML, CSS and Bootstrap.</p>
+                    <button class="btn btn-success">Read More</button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="content-box bg-light text-center p-4 shadow">
+                    <h3>Support</h3>
+                    <p>We provide support and solutions for website-related problems.</p>
+                    <button class="btn btn-warning">Read More</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3">
+        <p class="mb-0">© 2026 My Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

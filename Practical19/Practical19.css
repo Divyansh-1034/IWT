@@ -1,0 +1,23 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+}
+
+header {
+    min-height: 220px;
+}
+
+.portal-card {
+    min-height: 210px;
+    transition: 0.3s;
+}
+
+.portal-card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    margin-top: 30px;
+}
